@@ -3,7 +3,7 @@
 <b>Module Name:</b> Registration<br>
 <b>Test Title:</b> Registering with Email and Password<br>
 <b>Description:</b> A user shall be able to register the system via using his email and password<br>
-<b>Test Designed By:</b> <a href='FatihDogan.md'>Fatih Doğan</a><br>
+<b>Test Designed By:</b> [[Fatih Doğan | FatihDogan]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
 <b>Test Executed By:</b> N/A<br>
 <b>Test Execution Date:</b> N/A<br>
@@ -25,7 +25,7 @@
 <b>Module Name:</b> Registration<br>
 <b>Test Title:</b> Registering with Google Account<br>
 <b>Description:</b> A user shall be able to register the system via using his Google Account<br>
-<b>Test Designed By:</b> <a href='FatihDogan.md'>Fatih Doğan</a><br>
+<b>Test Designed By:</b> [[Fatih Doğan | FatihDogan]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
 <b>Test Executed By:</b> N/A<br>
 <b>Test Execution Date:</b> N/A<br>
@@ -42,7 +42,7 @@
 <b>Module Name:</b> Registration<br>
 <b>Test Title:</b> Forgotten Password saving<br>
 <b>Description:</b> A user shall be able to reset his/her password with his/her password<br>
-<b>Test Designed By:</b> <a href='FatihDogan.md'>Fatih Doğan</a><br>
+<b>Test Designed By:</b> [[Fatih Doğan | FatihDogan]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
 <b>Test Executed By:</b> N/A<br>
 <b>Test Execution Date:</b> N/A<br>
@@ -62,7 +62,7 @@
 <b>Module Name:</b> Adding Story<br>
 <b>Test Title:</b> Adding a Story<br>
 <b>Description:</b> A logged in user shall be able to add a story into the system.<br>
-<b>Test Designed By:</b> <a href='BulentHacioglu.md'>Bülent Hacıoğlu</a><br>
+<b>Test Designed By:</b> [[Bülent Hacıoğlu | BulentHacioglu]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
 <b>Test Executed By:</b> N/A<br>
 <b>Test Execution Date:</b> N/A<br>
@@ -82,7 +82,7 @@
 <b>Module Name:</b> Reporting a Story<br>
 <b>Test Title:</b> Verify a registered user shall be able to report a story<br>
 <b>Description:</b> A registered user shall be able to report an inappropriate content.<br>
-<b>Test Designed By:</b> <a href='CenkTemeloglu.md'>Cenk Temeloğlu</a><br>
+<b>Test Designed By:</b> [[Cenk Temeloğlu | CenkTemeloglu]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
 <b>Test Executed By:</b> N/A<br>
 <b>Test Execution Date:</b> N/A<br>
@@ -107,7 +107,7 @@
 <b>Module Name:</b> Commenting<br>
 <b>Test Title:</b> Commenting on a story<br>
 <b>Description:</b> A logged in user shall be able to comment on an existing story in the system.<br>
-<b>Test Designed By:</b> <a href='AtakanArikan.md'>Atakan Arıkan</a><br>
+<b>Test Designed By:</b> [[Atakan Arıkan | AtakanArikan]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
 <b>Test Executed By:</b> N/A<br>
 <b>Test Execution Date:</b> N/A<br>
@@ -127,7 +127,7 @@
 <b>Module Name:</b> Modification<br>
 <b>Test Title:</b> Modifying a story<br>
 <b>Description:</b> A logged in user shall be able to modify a story that he/she previously created.<br>
-<b>Test Designed By:</b> <a href='NarinMahmuti.md'>Narin Mahmuti</a><br>
+<b>Test Designed By:</b> [[Narin Mahmuti | NarinMahmuti]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
 <b>Test Executed By:</b> N/A<br>
 <b>Test Execution Date:</b> N/A<br>
@@ -147,7 +147,7 @@
 <b>Module Name:</b> Tagging<br>
 <b>Test Title:</b> Tagging an existing story<br>
 <b>Description:</b> A logged in user shall be able to add a tag for his owned stories.<br>
-<b>Test Designed By:</b> <a href='MehmetBilalYasar.md'>Mehmet Bilal Yasar</a><br>
+<b>Test Designed By:</b> [[Mehmet Bilal Yasar | MehmetBilalYasar]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
 <b>Test Executed By:</b> N/A<br>
 <b>Test Execution Date:</b> N/A<br>
@@ -167,7 +167,7 @@
 <b>Module Name:</b> Tagging<br>
 <b>Test Title:</b> Tagging while creating story<br>
 <b>Description:</b> A logged in user shall be able to add a tag for his owned stories.<br>
-<b>Test Designed By:</b> <a href='MehmetBilalYasar.md'>Mehmet Bilal Yasar</a><br>
+<b>Test Designed By:</b> [[Mehmet Bilal Yasar | MehmetBilalYasar]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
 <b>Test Executed By:</b> N/A<br>
 <b>Test Execution Date:</b> N/A<br>
@@ -187,7 +187,7 @@
 <b>Module Name:</b> Simple Searching<br>
 <b>Test Title:</b> Searching for a keyword without using advanced search options<br>
 <b>Description:</b> A user shall be able to search for stories including or tagged by desired keyword(s).<br>
-<b>Test Designed By:</b> <a href='AbdulkadirCelikkanat.md'>Abdulkadir Çelikkanat</a><br>
+<b>Test Designed By:</b> [[Abdulkadir Çelikkanat | AbdulkadirCelikkanat]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
 <b>Test Executed By:</b> N/A<br>
 <b>Test Execution Date:</b> N/A<br>
@@ -206,7 +206,7 @@
 <b>Module Name:</b> Advanced Searching<br>
 <b>Test Title:</b> Searching for a keyword with using advanced search options<br>
 <b>Description:</b> A user shall be able to search for stories including or tagged by desired keyword(s), written by a specific user, in certain time interval and containing images or videos. <br>
-<b>Test Designed By:</b> <a href='AbdulkadirCelikkanat.md'>Abdulkadir Çelikkanat</a><br>
+<b>Test Designed By:</b> [[Abdulkadir Çelikkanat | AbdulkadirCelikkanat]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
 <b>Test Executed By:</b> N/A<br>
 <b>Test Execution Date:</b> N/A<br>
@@ -230,7 +230,7 @@
 <b>Module Name:</b> Follow a User<br>
 <b>Test Title:</b> Following a user<br>
 <b>Description:</b> A user shall be able to follow another user<br>
-<b>Test Designed By:</b> <a href='GamzeIremKas.md'>Gamze İrem Kaş</a><br>
+<b>Test Designed By:</b> [[Gamze İrem Kaş | GamzeIremKas]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
 <b>Test Executed By:</b> N/A<br>
 <b>Test Execution Date:</b> N/A<br>
@@ -248,7 +248,7 @@
 <b>Module Name:</b> Voting<br>
 <b>Test Title:</b> Voting a Story<br>
 <b>Description:</b> A user shall be able to vote a story<br>
-<b>Test Designed By:</b> <a href='OguzhanMuratCakmak.md'>Oguzhan Murat Cakmak</a><br>
+<b>Test Designed By:</b> [[Oguzhan Murat Cakmak | OguzhanMuratCakmak]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
 <b>Test Executed By:</b> N/A<br>
 <b>Test Execution Date:</b> N/A<br>
