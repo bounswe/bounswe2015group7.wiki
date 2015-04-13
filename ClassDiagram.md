@@ -1,1 +1,1 @@
-![http://wiki.bounswe2015group7.googlecode.com/git/images/class-diagram.png](http://wiki.bounswe2015group7.googlecode.com/git/images/class-diagram.png)
+[[images/class-diagram.png]]
