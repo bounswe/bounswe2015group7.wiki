@@ -1,5 +1,6 @@
 # Introduction #
-![http://wiki.bounswe2015group7.googlecode.com/git/images/user-fatihdogan.jpg](http://wiki.bounswe2015group7.googlecode.com/git/images/user-fatihdogan.jpg)
+
+[[images/user-fatihdogan.jpg]]
 
 I am currently pursuing Bachelor's Degree on Computer Engineering on Boğaziçi University. It is my 3rd year.
 
