@@ -1,5 +1,5 @@
 # Introduction #
-[[user-narinmahmuti.jpg]]
+[[images/user-narinmahmuti.jpg]]
 
 I'm currently studying abroad in Istanbul, pursuing a degree in Computer Engineering in Bogazici University.
 
