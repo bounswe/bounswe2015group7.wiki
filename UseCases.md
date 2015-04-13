@@ -1,4 +1,4 @@
-![http://i.imgur.com/42aQhMD.png](http://i.imgur.com/42aQhMD.png)
+[[images/usecases.png]]
 
 #Use Cases and Diagram(on progress 03/14/15,21:56)
 
