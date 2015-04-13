@@ -1,4 +1,4 @@
-http://i.imgur.com/heoYTrb.jpg?1
+[[images/user-atakanarikan.jpg]]
 # Introduction #
 
 Studying Computer Engineering in Bogazici University in Istanbul.
