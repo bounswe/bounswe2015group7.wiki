@@ -57,6 +57,7 @@
   * As an user, I want to see the recent popular contents and tags.
   * As a registered user, the system should be able to recommend contents that may interest me.
   * As an unregistered user, I want to see interesting things on home page of website/application so that i can register curiously.
+
 ## Website & Mobile Application ##
   * As a user, i want to see an application as simple as possible.
   * As a user, I want to be able to refer to a "help" section in case I run into any problems while using the website/application.
@@ -68,6 +69,7 @@
   * As a registered user, I want to see categorization on home page (text,video,audio or image).
   * As an user, I want to be able to view the relation of a tag to the other tags.
   * As a developer i want to access some datas via some api, like rest api.
+
 ## Others ##
   * As a registered user, I want to save posts that I liked, so that I can view those posts later.
   * As an end-user, I want to add my comments without any character limitations.
@@ -75,5 +77,6 @@
   * As a registered/unregistered user I don’t want to see the copy-paste content so that I can learn different thing.
   * As a registered user i want to invite my friends via email.
   * As a user of the system, I want to have a mechanism to delete the content temporarily that is reported as unappropriate, and then I am able to control the content, and decide the content whether appropriate or not.
+
 #### Credits ####
 This user stories were written on Google Doc file by Atakan, Oğuzhan Murat, Fatih, İrem, Narin, Cenk, Abdulkadir , Mustafa and Bilal.
