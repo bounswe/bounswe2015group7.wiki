@@ -18,7 +18,7 @@
   * Guest will become a registered user.
   * As a user, he can now login with is username and password.
 
-![http://wiki.bounswe2015group7.googlecode.com/git/images/sequence-diagram-1.png](http://wiki.bounswe2015group7.googlecode.com/git/images/sequence-diagram-1.png)
+[[images/sequence-diagram-1.png]]
 
 ### Sequence Diagram 2 ###
 
@@ -47,7 +47,7 @@
   * User can report the story.
   * User can search the story with title and tags.
 
-![http://wiki.bounswe2015group7.googlecode.com/git/images/sequence-diagram-2.png](http://wiki.bounswe2015group7.googlecode.com/git/images/sequence-diagram-2.png)
+[[images/sequence-diagram-2.png]]
 
 ### Sequence Diagram 3 ###
 
@@ -87,8 +87,7 @@
   * Owner of the story gets notified that his story gets a comment.
   * The comment gets recorded and gets displayed under the story.
 
-
-![http://wiki.bounswe2015group7.googlecode.com/git/images/sequence-diagram-3.jpg](http://wiki.bounswe2015group7.googlecode.com/git/images/sequence-diagram-3.jpg)
+[[images/sequence-diagram-3.jpg]]
 
 ### Sequence Diagram 4 ###
 
@@ -109,4 +108,4 @@
 
   * System updates user's new information.
 
-![http://wiki.bounswe2015group7.googlecode.com/git/images/sequence-diagram-4.png](http://wiki.bounswe2015group7.googlecode.com/git/images/sequence-diagram-4.png)
+[[images/sequence-diagram-4.png]]
