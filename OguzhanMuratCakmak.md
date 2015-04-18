@@ -18,10 +18,10 @@ I was on board as an assistant engineer for 3 years, then I decided to make a ma
 
 -C/C++(Beginner)
 
+-Pyhton(Intermediate)
+
 ### Contact Info ###
 
 **E-mail**: oguzhanmc@gmail.com
-
-**Phone**: 0 532 367 96 99
 
 **Adress**: Beşiktaş / İstanbul
