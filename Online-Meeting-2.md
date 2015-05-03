@@ -2,7 +2,7 @@ It was the report of meeting held in May 3rd,2015.
 
 **Subject:** Review general project 
 
-**Location:** Google+ Hangouts
+**Location:** Google Hangouts
 
 **Participants:**
   * Abdulkadir Çelikkanat
