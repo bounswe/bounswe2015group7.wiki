@@ -42,3 +42,6 @@ You can read through and get impressed by our [wiki](https://code.google.com/p/b
     * [Mustafa Feyzioğlu](MustafaFeyzioglu.md)
     * [Narin Mahmuti - Group Communicator](NarinMahmuti.md)
     * [Oğuzhan Murat Çakmak](OguzhanMuratCakmak.md)
+
+  * Documentation
+    * [MathematicalOperations.zip](MathematicalOperations.java.zip)
