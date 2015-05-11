@@ -7,3 +7,7 @@
 
 **Create a Story**
 [[images/create_story.jpg]]
+
+
+**Edit a Story**
+[[images/edit_story.jpg]]
