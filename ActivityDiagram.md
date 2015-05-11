@@ -13,4 +13,4 @@
 [[images/edit_story.jpg]]
 
 **Profile Management**
-![](http://oi57.tinypic.com/2ymwyrl.jpg)
+![](http://i61.tinypic.com/jr2nag.jpg)
