@@ -14,3 +14,5 @@
 
 **Profile Management**
 ![](http://i61.tinypic.com/jr2nag.jpg)
+
+**View a Story**
