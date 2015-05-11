@@ -11,3 +11,6 @@
 
 **Edit a Story**
 [[images/edit_story.jpg]]
+
+**Profile Management**
+![](http://oi57.tinypic.com/2ymwyrl.jpg)
