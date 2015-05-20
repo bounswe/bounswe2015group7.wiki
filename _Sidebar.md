@@ -27,7 +27,6 @@
   * [[04.03.2015 - Meeting 3 | Meeting04032015 ]]
   * [[23.02.2015 - Meeting 2 | Meeting23022015 ]]
   * [[20.02.2015 - Meeting 1 | Meeting20022015 ]]
-
  *  Members
   *  [[Abdulkadir Çelikkanat |AbdulkadirCelikkanat  ]]
   *  [[Ahmet Safa Orhan |AhmetSafaOrhan  ]]
@@ -41,6 +40,5 @@
   *  [[Mustafa Feyzioğlu|MustafaFeyzioglu  ]]
   *  [[Narin Mahmuti - Group Communicator | NarinMahmuti  ]]
   *  [[Oğuzhan Murat Çakmak | OguzhanMuratCakmak  ]]
-
  * Documentation
   * [[MathematicalOperations.zip | MathematicalOperations.java.zip ]]
