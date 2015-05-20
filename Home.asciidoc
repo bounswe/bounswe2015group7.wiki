@@ -1,3 +1,4 @@
+![http://tinypic.com/r/33ym6g0/8](http://tinypic.com/r/33ym6g0/8)
 This is a web platform where you can share your stories and present certain cultures with people.
 
 The Sculture project had its head-start in the astonishing course CMPE 352 of Boğaziçi University. In addition, it is being eagerly developed by about a dozen of computer engineering students, who are known by the name Group 7.
@@ -5,3 +6,52 @@ The Sculture project had its head-start in the astonishing course CMPE 352 of Bo
 You can read through and get impressed by our wiki, or if you are feeling cool enough, you can take a look at the source code.
 
 You can reach documentation here: https://github.com/bounswe/bounswe2015group7/wiki/MathematicalOperations.java.zip
+
+## Research ##
+  *  [[Crowdsourcing | Crowdsourcing]]
+  *  [[Semantic Tagging and Searching | SemanticTaggingSearching]]
+  *  [[Android Application Development | BuldingAndroidApplication]]
+
+## Project Development ##
+  *  [[Activity Diagram | ActivityDiagram]]
+  *  [[Responsibility Assignment Matrix | Responsibility-Assignment-Matrix]]
+  *  [[Project Plan | Project-Plan]]
+  *  [[Web Mockup|WebMockup ]]
+  *  [[Mobile Mockups|MobileMockups ]]
+  *  [[User Stories | UserStories]]
+  *  [[Class Diagram | ClassDiagram ]]
+  *  [[Sequence Diagrams | SequenceDiagrams ]]
+  *  [[Test Cases | TestCases]]
+  *  [[Use Cases|UseCases ]]
+  *  [[Requirements | Requirements]]
+  *  [[Scenarios | Scenarios]]
+  *  [[Domain Analysis | DomainAnalysis]]
+
+## Meetings ##
+  * [[03.05.2015 - Online Meeting 2 | Online-Meeting-2 ]]
+  * [[25.03.2015 - Customer Meeting 3|CustomerMeeting3 ]]
+  * [[23.03.2015 - Meeting 5|Meeting23032015  ]]
+  * [[21.03.2015 - Online Meeting 1 | OnlineMeeting1 ]]
+  * [[18.03.2015 - Customer Meeting 2 | CustomerMeeting2 ]]
+  * [[18.03.2015 - Meeting 4 | Meeting18032015 ]]
+  * [[04.03.2015 - Customer Meeting 1 | CustomerMeeting1 ]]
+  * [[04.03.2015 - Meeting 3 | Meeting04032015 ]]
+  * [[23.02.2015 - Meeting 2 | Meeting23022015 ]]
+  * [[20.02.2015 - Meeting 1 | Meeting20022015 ]]
+
+## Members ##
+  *  [[Abdulkadir Çelikkanat |AbdulkadirCelikkanat  ]]
+  *  [[Ahmet Safa Orhan |AhmetSafaOrhan  ]]
+  *  [[ Atakan Arıkan |AtakanArikan]]
+  *  [[ Fatih Doğan |FatihDogan]]
+  *  [[Bülent Hacıoğlu |BulentHacioglu  ]]
+  *  [[Cenk Temeloğlu |CenkTemeloglu  ]]
+  *  [[Emre Miraç Paksoy | EmreMiracPaksoy ]]
+  *  [[ Gamze İrem Kaş |GamzeIremKas ]]
+  *  [[Mehmet Bilal Yasar |MehmetBilalYasar  ]]
+  *  [[Mustafa Feyzioğlu|MustafaFeyzioglu  ]]
+  *  [[Narin Mahmuti - Group Communicator | NarinMahmuti  ]]
+  *  [[Oğuzhan Murat Çakmak | OguzhanMuratCakmak  ]]
+
+## Documentation ##
+  * [[MathematicalOperations.zip | MathematicalOperations.java.zip ]]
