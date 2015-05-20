@@ -4,7 +4,7 @@
 
 <img src='https://avatars0.githubusercontent.com/u/4990386?v=3&s=460&nonsense=.png align=' height='200' />
 
-|  Boun CMPE Student  |  **Android Developer**  |  Hackathon Fan  |  **Hobbyist Handsome Hacker **|
+|  Boun CMPE Student  |  **Android Developer**  |  Hackathon Fan  |
 
 
 
