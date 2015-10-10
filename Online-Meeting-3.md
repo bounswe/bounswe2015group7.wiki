@@ -17,7 +17,7 @@
 
 **Meeting Objectives:**
  * Revising our Requirements and making any necessary changes
- * Going over our Project Plan from last semester and modifying it according to the revised version of Requirements Analysis
+ * Going over our Project Plan from last semester and modifying it according to the revised version of Requirements
 
 **Action Items**
  * Requirements were revised and no need for any changes were observed
