@@ -1,6 +1,6 @@
 **Date:** 5.10.2015
 
-**Subject:** Requirement Analysis Revision, Project Plan Presentation
+**Subject:** Requirements Revision, Project Plan Presentation
 
 **Location:** Slack
 
@@ -16,7 +16,7 @@
   * Narin Mahmuti - Group Communicator
 
 **Meeting Objectives:**
- * Revising our Requirements Analysis and making any necessary changes
+ * Revising our Requirements and making any necessary changes
  * Going over our Project Plan from last semester and modifying it according to the revised version of Requirements Analysis
 
 **Action Items**
