@@ -28,6 +28,7 @@ You can reach documentation here: https://github.com/bounswe/bounswe2015group7/w
   *  [[Domain Analysis | DomainAnalysis]]
 
 ## Meetings ##
+  * [[05.10.2015 - Online Meeting 3 | Online-Meeting-3 ]]
   * [[03.05.2015 - Online Meeting 2 | Online-Meeting-2 ]]
   * [[25.03.2015 - Customer Meeting 3|CustomerMeeting3 ]]
   * [[23.03.2015 - Meeting 5|Meeting23032015  ]]
