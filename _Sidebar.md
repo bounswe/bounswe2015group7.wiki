@@ -13,7 +13,7 @@
   *  [[Sequence Diagrams | SequenceDiagrams ]]
   *  [[Test Cases | TestCases]]
   *  [[Use Cases|UseCases ]]
-  *  [[Requirements [REVISED ON 13.10.2015] | Requirements]]
+  *  [[Requirements | Requirements]]
   *  [[Scenarios | Scenarios]]
   *  [[Domain Analysis | DomainAnalysis]]
  * Meetings
