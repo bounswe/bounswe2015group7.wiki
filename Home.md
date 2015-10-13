@@ -23,7 +23,7 @@ You can reach documentation here: https://github.com/bounswe/bounswe2015group7/w
   *  [[Sequence Diagrams | SequenceDiagrams ]]
   *  [[Test Cases | TestCases]]
   *  [[Use Cases|UseCases ]]
-  *  [[Requirements [REVISED ON 13.10.2015] | Requirements]]
+  *  [[Requirements | Requirements]]
   *  [[Scenarios | Scenarios]]
   *  [[Domain Analysis | DomainAnalysis]]
 
