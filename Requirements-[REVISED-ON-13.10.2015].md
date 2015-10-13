@@ -29,43 +29,40 @@ Users shall tag the content they are posting to make their post easily findable 
     * 1.1 Sign Up & Account Management
       * 1.1.1 Only registered users shall be able to make changes on the content of the system.
       * 1.1.2 For registration, a user shall provide a username, a valid e-mail address and a password.
-      * 1.1.3 The registration is not required payment.
+      * 1.1.3 The registration shall not require a payment of any sort.
       * 1.1.4 A registered user shall be able to change his/her password, or e-mail address later.
-      * 1.1.5 A registered user shall be able to reset her password via her e-mail if he forget her password.
-      * 1.1.6 A user shall be able to register via their social network profiles, like Twitter, Facebook.
+      * 1.1.5 A registered user shall be able to reset their password via their e-mail if they forget their password.
+      * 1.1.6 A user shall be able to register via their social network profiles like Facebook.
     * 1.2 Contribution
       * 1.2.1 Creating a new Story
         * 1.2.1.1 Only registered users shall be able to create a new story.
         * 1.2.1.2 A story shall have a title which represents the content.
         * 1.2.1.3 A story shall be able to contain third party references.
-        * 1.2.1.4 A story shall have one or more tag about its content.
-        * 1.2.1.5 A story shall have one or more location info.
-        * 1.2.1.6 A story shall have one or more history info.
+        * 1.2.1.4 A story shall have one or more tags about its content.
+        * 1.2.1.5 A story shall be able to have one or more location info.
+        * 1.2.1.6 A story shall be able to have one or more history info.
         * 1.2.1.7 A story shall be able to contain image and video.
       * 1.2.2 Modifying an existing story
         * 1.2.2.1 A story owner or promoted user shall be able to edit any existing story.
-        * 1.2.2.2 A story owner or promoted user shall be able to revert a modification on existing story.
+        * 1.2.2.2 A story owner or promoted user shall be able to revert a modification on an existing story.
         * 1.2.2.3 A story owner or promoted user shall be able to add/remove tags of an existing story.
         * 1.2.2.4 A story owner or promoted user shall be able to change the title of an existing story.
-        * 1.2.2.5 A story owner or promoted user shall be able to mark as inappropriate for children id it is necessary.
-        * 1.2.2.6 A user shall be able to change location and history information of an existing story.
+        * 1.2.2.5 A user shall be able to change location and history information of an existing story.
       * 1.2.3 Feedback
         * 1.2.3.1 A registered user shall be able to comment on an existing story or comment.
-        * 1.2.3.2 A comment shall be able to contain text, image, video and third party references.
+        * 1.2.3.2 A comment shall be able to contain text, image and third party references.
         * 1.2.3.3 A registered user shall be able to mark an existing story or comment as liked or disliked.
-        * 1.2.3.4 A registered user shall be able to report a story as spam, advertisement etc. to help to remove it.
+        * 1.2.3.4 A registered user shall be able to report a story as spam, advertisement etc. to help remove it.
     * 1.3 Searching and Filtering
       * 1.3.1 A user shall be able to search all stories according to title, content, tag, location and history information with keywords.
       * 1.3.2 A user shall be able to filter a search result according to tags, location and history information.
-      * 1.3.3 A user shall be able to explicitly include contents which are inappropriate for children while searching.
     * 1.4 Social
       * 1.4.1 A user shall be able to share a story via e-mail or popular social platforms.
       * 1.4.2 A registered user shall be able to follow another user.
     * 1.5 Recommendations
       * 1.5.1 The home page should present trending (new and popular) stories.
-      * 1.5.2 The home page should present trending stories about user's location.
-      * 1.5.3 The home page should present most related stories to registered user's most recent search.
-      * 1.5.4 Each story page should present most related stories according to tags and locations.
+      * 1.5.2 The home page should present trending stories about the user's location.
+      * 1.5.3 Each story page should present most related stories according to tags and locations.
     * 1.6 Tagging
       * 1.6.1 Tags shall be unambiguous. The ambiguity should be prevented by using parenthesized short description to make unique the tag.
       * 1.6.2 Each tag shall have its own page.
@@ -80,8 +77,10 @@ Users shall tag the content they are posting to make their post easily findable 
     * 2.1 Availability
       * 2.1.1 The website should support most recent versions of Google Chrome, Mozilla Firefox, Opera, Internet Explorer, Safari browsers.
       * 2.1.2 The mobile application should support Android OS.
-        * 2.1.2.1 The application should support the latest API level. Current maximum API level is 22. (updated on March 15, 2015)
-        * 2.1.2.2 The lowest API requirement is the highest non-obsolete API version which supports at least 90% of Android user-base according to [the dashboard on Android.com](https://developer.android.com/about/dashboards/index.html) Current minimum API level is 15. (updated on March 2, 2015)
+        * 2.1.2.1 The application should support the latest API level. Current maximum API level is 23. (updated on October 13, 2015)
+        * 2.1.2.2 The lowest API requirement is the highest non-obsolete API version which supports at least 90% of Android user-base according to [the dashboard on Android.com](https://developer.android.com/about/dashboards/index.html) Current minimum API level is 16. (updated on October 13, 2015)
     * 2.2 Security
       * 2.2.1 The system should use a hash function which will be determined later to store users passwords.
       * 2.2.2 Accessing private data of a user shell be required authentication of the user.
+    * 2.3 Language
+      * 2.2.1 The website and application shall operate solely in English.
