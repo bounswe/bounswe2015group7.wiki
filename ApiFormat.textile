@@ -1,0 +1,34 @@
+/story/create
+request
+{
+	"userId" : int,
+	"content" : string,
+	"tags" : ["tag1" , "tag2"],
+	"historyTag" : ["tag1", "tag2"],
+	"locationTag" : ["tag1", "tag2"]
+}
+--------------------------------
+/story/update
+request
+{
+	"id" : int,
+	"content" : string,
+	"tags" : ["tag1" , "tag2"],
+	"historyTag" : ["tag1", "tag2"],
+	"locationTag" : ["tag1", "tag2"]
+}
+-------------------------------------
+/story/get?story_id=ID
+response
+{
+	"id" : int,
+	"userId" : int,
+	"lastEditedUserId" : int,
+	"createDate" : int, //UNIX
+	"lastEditDate" : int,
+	"content" : string,
+	"tags" : ["tag1" , "tag2"],
+	"historyTag" : ["tag1", "tag2"],
+	"locationTag" : ["tag1", "tag2"],
+}
+-------------------------------------
