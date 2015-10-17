@@ -7,6 +7,8 @@ USER
 	text GOOGLE_ID,   ??
 	text TWITTER_ID,  ??
 	boolean IS_PROMOTED not null,
+	boolean IS_ADMIN not null,
+
 	
 STORY
 	int STORY_ID not null, auto increment, unique (PRIMARY KEY)
