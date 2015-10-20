@@ -20,6 +20,7 @@
   * [[DATABASE FORMAT | DatabaseFormat]]
   * [[API FORMAT | ApiFormat]]
  * Meetings
+  * [[12.10.2015 - Meeting 6 | Meeting6 ]]
   * [[05.10.2015 - Online Meeting 3 | Online-Meeting-3 ]]
   * [[03.05.2015 - Online Meeting 2 | Online-Meeting-2 ]]
   * [[25.03.2015 - Customer Meeting 3|CustomerMeeting3 ]]
@@ -32,7 +33,6 @@
   * [[23.02.2015 - Meeting 2 | Meeting23022015 ]]
   * [[20.02.2015 - Meeting 1 | Meeting20022015 ]]
  *  Members
-  *  [[Abdulkadir Çelikkanat |AbdulkadirCelikkanat  ]]
   *  [[Ahmet Safa Orhan |AhmetSafaOrhan  ]]
   *  [[ Atakan Arıkan |AtakanArikan]]
   *  [[ Fatih Doğan |FatihDogan]]
@@ -41,8 +41,10 @@
   *  [[Emre Miraç Paksoy | EmreMiracPaksoy ]]
   *  [[ Gamze İrem Kaş |GamzeIremKas ]]
   *  [[Mehmet Bilal Yasar |MehmetBilalYasar  ]]
-  *  [[Mustafa Feyzioğlu|MustafaFeyzioglu  ]]
   *  [[Narin Mahmuti - Group Communicator | NarinMahmuti  ]]
+ * Former Members
   *  [[Oğuzhan Murat Çakmak | OguzhanMuratCakmak  ]]
+  *  [[Abdulkadir Çelikkanat |AbdulkadirCelikkanat  ]]
+  *  [[Mustafa Feyzioğlu|MustafaFeyzioglu  ]]
  * Documentation
   * [[MathematicalOperations.zip | MathematicalOperations.java.zip ]]
