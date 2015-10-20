@@ -4,15 +4,13 @@ USER
 	text EMAIL not null,
 	text PASSWORD_HASH not null,
 	text FACEBOOK_ID, ??
-	text GOOGLE_ID,   ??
-	text TWITTER_ID,  ??
+        text FACEBOOK_TOKEN ??
 	boolean IS_PROMOTED not null,
-	boolean IS_ADMIN not null,
+        int NOTIFICATION_RATE,
 
 	
 STORY
 	int STORY_ID not null, auto increment, unique (PRIMARY KEY)
-	int REVISION not null,
 	int OWNER_ID not null,
 	int CREATE_DATE not null,
 	int LAST_EDITOR_ID not null,
@@ -20,43 +18,35 @@ STORY
 	text CONTENT not null,
 	int POSITIVE_VOTE not null,
 	int NEGATIVE_VOTE not null,
-	
-STORY_OLD
-	int STORY_ID not null, (PRIMARY KEY)
-	int REVISION not null, (PRIMARY KEY)
-	int EDITOR_ID not null,
-	int EDIT_DATE not null,
-	text CONTENT not null,
+        int REPORT_COUNT not null,
 	
 COMMENT
 	int COMMENT_ID not null, auto increment, unique (PRIMARY KEY)
 	int STORY_ID not null,
 	int OWNER_ID not null,
 	int CREATE_DATE not null,
+	text CONTENT not null,
 	int LAST_EDIT_DATE not null,
 	
 RELATION_FOLLOW_USER
-	int FOLLOWER_ID not null, (PRIMARY KEY)
-	int FOLLOWED_ID not null, (PRIMARY KEY)
+	int FOLLOWER_USER_ID not null, (PRIMARY KEY)
+	int FOLLOWED_USER_ID not null, (PRIMARY KEY)
 	
 RELATION_FOLLOW_STORY
-	int FOLLOWER_ID not null, (PRIMARY KEY)
+	int FOLLOWER_USER_ID not null, (PRIMARY KEY)
 	int FOLLOWED_STORY_ID not null, (PRIMARY KEY)
+
+REPORT_STORY
+	int REPORTING_USER_ID not null, (PRIMARY KEY)
+	int REPORTED_STORY_ID not null, (PRIMARY KEY)
 	
 RELATION_TAG
 	int STORY_ID,
 	text TAG_TITLE,
 
 TAG
-	text TITLE not null, (PRIMARY KEY)
-	int REVISION, not null
-	text CONTENT,
-	int LAST_EDITOR_ID not null
-	int LAST_EDIT_DATE not null
-
-TAG_OLD
-	text TITLE not null, (PRIMARY KEY)
-	int REVISION, not null (PRIMARY KEY)
-	text CONTENT,
+	text TAG_TITLE not null, (PRIMARY KEY)
+	text DESCRIPTION,
+        boolean IS_LOCATION
 	int LAST_EDITOR_ID not null
 	int LAST_EDIT_DATE not null
