@@ -1,1 +1,1 @@
-[Project Plan](https://raw.githubusercontent.com/wiki/bounswe/bounswe2015group7/files/sculture-cmpe352.pod)
+[Project Plan](https://raw.githubusercontent.com/wiki/bounswe/bounswe2015group7/files/sculture.pod)
