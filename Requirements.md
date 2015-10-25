@@ -41,13 +41,12 @@ Users shall tag the content they are posting to make their post easily findable 
         * 1.2.1.4 A story shall have one or more tags about its content.
         * 1.2.1.5 A story shall be able to have one or more location info.
         * 1.2.1.6 A story shall be able to have one or more history info.
-        * 1.2.1.7 A story shall be able to contain image and video.
+        * 1.2.1.7 A story shall be able to contain image, audio and video.
       * 1.2.2 Modifying an existing story
         * 1.2.2.1 A story owner or promoted user shall be able to edit any existing story.
-        * 1.2.2.2 A story owner or promoted user shall be able to revert a modification on an existing story.
-        * 1.2.2.3 A story owner or promoted user shall be able to add/remove tags of an existing story.
-        * 1.2.2.4 A story owner or promoted user shall be able to change the title of an existing story.
-        * 1.2.2.5 A user shall be able to change location and history information of an existing story.
+        * 1.2.2.2 A story owner or promoted user shall be able to add/remove tags of an existing story.
+        * 1.2.2.3 A story owner or promoted user shall be able to change the title of an existing story.
+        * 1.2.2.4 A user shall be able to change location and history information of an existing story.
       * 1.2.3 Feedback
         * 1.2.3.1 A registered user shall be able to comment on an existing story or comment.
         * 1.2.3.2 A comment shall be able to contain text, image and third party references.
@@ -62,7 +61,9 @@ Users shall tag the content they are posting to make their post easily findable 
     * 1.5 Recommendations
       * 1.5.1 The home page should present trending (new and popular) stories.
       * 1.5.2 The home page should present trending stories about the user's location.
-      * 1.5.3 Each story page should present most related stories according to tags and locations.
+      * 1.5.3 The home page should present content by the people the user is following.
+      * 1.5.4 The home page should present recommended posts based on the user's previous searches and/or liked posts.
+      * 1.5.5 Each story page should present most related stories according to tags and locations.
     * 1.6 Tagging
       * 1.6.1 Tags shall be unambiguous. The ambiguity should be prevented by using parenthesized short description to make unique the tag.
       * 1.6.2 Each tag shall have its own page.
