@@ -20,6 +20,7 @@
   * [[DATABASE FORMAT | DatabaseFormat]]
   * [[API FORMAT | ApiFormat]]
  * Meetings
+  * [[3.11.2015 - Customer Meeting 7 (Milestone Presentation Preview) | CustomerMeeting7 ]]
   * [[3.11.2015 - Customer Meeting 6 | CustomerMeeting6 ]]
   * [[27.10.2015 - Customer Meeting 5 | CustomerMeeting5 ]]
   * [[20.10.2015 - Customer Meeting 4 | CustomerMeeting4 ]]
