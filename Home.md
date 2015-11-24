@@ -31,7 +31,7 @@ You can reach documentation here: https://github.com/bounswe/bounswe2015group7/w
 
 ## Meetings ##
   * [[17.11.2015 - Customer Meeting 8 | CustomerMeeting8 ]]
-  * [[05.11.2015 - Online Meeting 4: Roadmap CHange | OnlineMeeting4 ]]
+  * [[05.11.2015 - Online Meeting 4: Roadmap Change | OnlineMeeting4 ]]
   * [[05.11.2015 - Customer Meeting 7 (Milestone Presentation Preview) | CustomerMeeting7 ]]
   * [[03.11.2015 - Customer Meeting 6 | CustomerMeeting6]]
   * [[27.10.2015 - Customer Meeting 5 | CustomerMeeting5 ]]
