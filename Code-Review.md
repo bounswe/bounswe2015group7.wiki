@@ -4,3 +4,4 @@
 | Cenk Temeloğlu  | Fatih Doğan  | [#161](../../bounswe2015group7/pull/161)  | 
 | Emre Miraç Paksoy | Cenk Temeloğlu | [#176] (../../bounswe2015group7/pull/176)
 | Bilal Yaşar  | Ahmet Safa Orhan  | [#175] (../../bounswe2015group7/issues/175)  | 
+| Ahmet Safa Orhan | Emre Miraç Paksoy | [#185] (../../bounswe2015group7/issues/185)  |   
