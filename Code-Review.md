@@ -1,5 +1,5 @@
 | Committer | Reviewer  |  Link | 
 |---|---|---|
 |  Fatih Doğan | Bilal Yaşar  |  [#155](../../bounswe2015group7/pull/155) |  
-|   |   |   |  
+| Cenk Temeloğlu  | Fatih Doğan  | [#161](../../bounswe2015group7/pull/161)  |  
 |   |   |   | 
