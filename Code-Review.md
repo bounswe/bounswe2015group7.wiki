@@ -5,3 +5,5 @@
 | Emre Miraç Paksoy | Cenk Temeloğlu | [#176] (../../bounswe2015group7/pull/176)
 | Bilal Yaşar  | Ahmet Safa Orhan  | [#175] (../../bounswe2015group7/issues/175)  | 
 | Ahmet Safa Orhan | Emre Miraç Paksoy | [#185] (../../bounswe2015group7/issues/185)  |   
+| Atakan Arıkan | Narin Mahmuti | [#164] (../../bounswe2015group7/issues/164)  |   
+| Narin Mahmuti | Atakan Arıkan | [#163] (../../bounswe2015group7/issues/163)  |   
