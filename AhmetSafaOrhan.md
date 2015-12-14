@@ -6,18 +6,6 @@
 
 |  Boun CMPE Student  |  **Android Developer**  |  Hackathon Fan  |
 
-
-
-```
-== A brief skill chart: ==
-
-  * Android: 4/5
-  * Back-end (PHP/WebServices/SQL/Crawlers etc): 3/5
-  * Fore-end (html / css / js / jquery etc.) : 3/5
-  * Useful little technologies (json / regex etc.) : 3.5/5
-```
-
-
 ## Contact ##
 
 ahmetsafaorhan<img src='http://upload.wikimedia.org/wikipedia/commons/8/88/At_sign.svg' height='10' />gmail.com
