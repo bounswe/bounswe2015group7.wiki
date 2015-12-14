@@ -4,8 +4,6 @@
 
 <img src='https://avatars0.githubusercontent.com/u/4990386?v=3&s=460&nonsense=.png align=' height='200' />
 
-|  Boun CMPE Student  |  **Android Developer**  |  Hackathon Fan  |
-
 ## Contact ##
 
 ahmetsafaorhan<img src='http://upload.wikimedia.org/wikipedia/commons/8/88/At_sign.svg' height='10' />gmail.com
