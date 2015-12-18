@@ -7,3 +7,5 @@
 | Ahmet Safa Orhan | Emre Miraç Paksoy | [#185] (../../bounswe2015group7/issues/185)  |   
 | Atakan Arıkan | Narin Mahmuti | [#164] (../../bounswe2015group7/issues/164)  |   
 | Narin Mahmuti | Atakan Arıkan | [#163] (../../bounswe2015group7/issues/163)  |   
+| Gamze İrem Kaş | Bülent Hacıoğlu | [#162] (../../bounswe2015group7/issues/162)  |   
+| Bülent Hacıoğlu | Gamze İrem Kaş | [#179] (../../bounswe2015group7/issues/179)  |   
