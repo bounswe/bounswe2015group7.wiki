@@ -6,7 +6,7 @@
  * User Tests
   * Android Tests
       * [[ Android User Tests | anroidusertest]]
-      * [[ Android User Tests User 1 | anroidusertest_user_1]]
+      * [[ User 1 | anroidusertest_user_1]]
  *  Pre-Research
   *  [[Crowdsourcing | Crowdsourcing]]
   *  [[Semantic Tagging and Searching | SemanticTaggingSearching]]
