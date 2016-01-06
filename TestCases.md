@@ -53,11 +53,11 @@
 <b>Dependencies:</b> N/A<br>
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td>Click “Add Story” button</td><td>  </td><td>Story adding page is loaded on browser</td><td>The story adding page appears on the screen</td><td>Pass</td><td>N/A</td></tr>
+<tr><td>1 </td><td>Click “Add Story” button</td><td>  </td><td>Story adding page is loaded on browser</td><td>Story adding page is loaded on browser</td><td>Pass</td><td>N/A</td></tr>
 <tr><td>2 </td><td>Add the story desired </td><td> text = “I was in India once...”</td><td>  </td><td>N/A</td><td>Pass</td><td>N/A</td></tr>
 <tr><td>3 </td><td>Add the title associated with the story</td><td>title="Diwali Memories"</td><td>  </td><td>N/A</td><td>Pass</td><td>N/A</td></tr>
 <tr><td>4 </td><td>Add the tags associated with the story</td><td>tags="Diwali , India , Festival"</td><td>  </td><td>N/A</td><td>Pass</td><td>N/A</td></tr>
-<tr><td>5 </td><td>Click “submit” button</td><td>  </td><td> View story page appears with the newly added story</td><td>Newly added story is shown on the view story page</td><td>Pass</td><td>N/A</td></tr></tbody></table>
+<tr><td>5 </td><td>Click “submit” button</td><td>  </td><td> View story page appears with the newly added story</td><td>View story page appears with the newly added story</td><td>Pass</td><td>N/A</td></tr></tbody></table>
 
 
 <h3>Test Case ID: TC_ST_2</h3>
@@ -92,17 +92,17 @@
 <b>Description:</b> A logged in user shall be able to comment on an existing story in the system.<br>
 <b>Test Designed By:</b> [[Atakan Arıkan | AtakanArikan]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
-<b>Test Executed By:</b> N/A<br>
-<b>Test Execution Date:</b> N/A<br>
+<b>Test Executed By:</b> [[Narin Mahmuti | NarinMahmuti]]<br>
+<b>Test Execution Date:</b> 6.1.2016<br>
 <b>Pre-condition 1:</b> Registered user must be logged into the system <br>
 <b>Pre-condition 2:</b> There must be an existing story in the system <br>
 <b>Dependencies:</b> N/A<br>
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td>Navigate to the story page </td><td>  </td><td>Story page is loaded on browser</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>2 </td><td>Click on the comment button </td><td>  </td><td>Comment section appears on the bottom of the page  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>3 </td><td>Add the comment desired</td><td>text = "I strongly agree with the OP on this one.."</td><td>  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>4 </td><td>Click on "Submit Comment" button</td><td>  </td><td> Updated version of the story page loads on the browser with the comment user added.</td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
+<tr><td>1 </td><td>Navigate to the story page </td><td>  </td><td>Story page is loaded on browser</td><td>Story page is loaded on browser</td><td>Pass</td><td>N/A</td></tr>
+<tr><td>2 </td><td>Click on the comment button </td><td>  </td><td>Comment section appears on the bottom of the page  </td><td>Comment section appears on the bottom of the page</td><td>Pass</td><td>There is no comment button on the design, but there is a textbox to enter the comment at the bottom of the page</td></tr>
+<tr><td>3 </td><td>Add the comment desired</td><td>text = "I strongly agree with the OP on this one.."</td><td>  </td><td>N/A</td><td>Pass</td><td>N/A</td></tr>
+<tr><td>4 </td><td>Click on "Submit Comment" button</td><td>  </td><td> Updated version of the story page loads on the browser with the comment user added.</td><td>Updated version of the story page loads on the browser with the comment user added.</td><td>Pass</td><td>N/A</td></tr></tbody></table>
 
 
 <h3>Test Case ID: TC_MD_1</h3>
