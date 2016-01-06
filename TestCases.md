@@ -157,7 +157,7 @@
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
 <tr><td>1 </td><td>Click the add tags button </td><td>  </td><td>Tagging frame will be loaded to screen  </td><td>N/A</td><td>Pass</td><td>Instead of a add tags button there is a textbox provided to enter the tags</td></tr>
-<tr><td>2 </td><td>User will add a tag </td><td>tag="bogazici"</td><td> tag will be added, some related tags will be displayed </td><td>The tag is added, no related tags suggested</td><td>Pass</td><td>N/A</td></tr></tbody></table>
+<tr><td>2 </td><td>User will add a tag </td><td>tag="bogazici"</td><td> tag will be added, some related tags will be displayed </td><td>The tag is added, no related tags suggested</td><td>Fail</td><td>N/A</td></tr></tbody></table>
 
 
 
