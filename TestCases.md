@@ -53,7 +53,7 @@
 <b>Dependencies:</b> N/A<br>
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td>Click “Add Story” button</td><td>  </td><td>Story adding page is loaded on browser</td><td>Story adding page is loaded on browser</td><td>Pass</td><td>N/A</td></tr>
+<tr><td>1 </td><td>Click “Add Story” button</td><td>  </td><td>Story adding page is loaded on browser</td><td>The story adding page appears on the screen</td><td>Pass</td><td>N/A</td></tr>
 <tr><td>2 </td><td>Add the story desired </td><td> text = “I was in India once...”</td><td>  </td><td>N/A</td><td>Pass</td><td>N/A</td></tr>
 <tr><td>3 </td><td>Add the title associated with the story</td><td>title="Diwali Memories"</td><td>  </td><td>N/A</td><td>Pass</td><td>N/A</td></tr>
 <tr><td>4 </td><td>Add the tags associated with the story</td><td>tags="Diwali , India , Festival"</td><td>  </td><td>N/A</td><td>Pass</td><td>N/A</td></tr>
