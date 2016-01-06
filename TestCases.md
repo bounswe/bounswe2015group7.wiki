@@ -20,23 +20,6 @@
 <tr><td>7 </td><td>Click on "Sign Up" button</td><td>  </td><td>If passwords match and email is valid and not in use, email verification page is loaded</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
 <tr><td>8 </td><td>Open the verification link on the arrived email</td><td>  </td><td>User profile page is loaded.</td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
 
-<h3>Test Case ID: TC_RG_2</h3>
-<b>Test Priority:</b> Medium<br>
-<b>Module Name:</b> Registration<br>
-<b>Test Title:</b> Registering with Google Account<br>
-<b>Description:</b> A user shall be able to register the system via using his Google Account<br>
-<b>Test Designed By:</b> [[Fatih Doğan | FatihDogan]]<br>
-<b>Test Design Date:</b> 29.03.2015<br>
-<b>Test Executed By:</b> N/A<br>
-<b>Test Execution Date:</b> N/A<br>
-<b>Pre-condition:</b>  The user has been navigated to registration page <br>
-<b>Dependencies:</b>  A Google account which is logged in.<br>
-
-<table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td>Click "sign in using Google Account"</td><td>  </td><td>Google Authentication page is loaded</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>2 </td><td>Click the "Approve" button</td><td>  </td><td>User profile page is loaded.</td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
-
-
 <h3>Test Case ID: TC_RG_3</h3>
 <b>Test Priority:</b> Medium<br>
 <b>Module Name:</b> Registration<br>
@@ -64,13 +47,13 @@
 <b>Description:</b> A logged in user shall be able to add a story into the system.<br>
 <b>Test Designed By:</b> [[Bülent Hacıoğlu | BulentHacioglu]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
-<b>Test Executed By:</b> N/A<br>
-<b>Test Execution Date:</b> N/A<br>
-<b>Pre-condition:</b> Registered user must be logged into the system <br>
+<b>Test Executed By:</b> [[Narin Mahmuti | NarinMahmuti]]<br>
+<b>Test Execution Date:</b> 6.1.2016<br>
+<b>Pre-condition:</b> Registered user must be logged in to the system <br>
 <b>Dependencies:</b> N/A<br>
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td>Click “Add Story” button</td><td>  </td><td>Story adding page is loaded on browser</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
+<tr><td>1 </td><td>Click “Add Story” button</td><td>  </td><td>Story adding page is loaded on browser</td><td>Story adding page is loaded on browser</td><td>Pass</td><td>N/A</td></tr>
 <tr><td>2 </td><td>Add the story desired </td><td> text = “I was in India once...”</td><td>  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
 <tr><td>3 </td><td>Add the title associated with the story</td><td>title="Diwali Memories"</td><td>  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
 <tr><td>4 </td><td>Add the tags associated with the story</td><td>tags="Diwali , India , Festival"</td><td>  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
