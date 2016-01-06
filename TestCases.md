@@ -5,20 +5,19 @@
 <b>Description:</b> A user shall be able to register the system via using his email and password<br>
 <b>Test Designed By:</b> [[Fatih Doğan | FatihDogan]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
-<b>Test Executed By:</b> N/A<br>
-<b>Test Execution Date:</b> N/A<br>
+<b>Test Executed By:</b> [[Bülent Hacıoğlu| BulentHacioglu]]<br>
+<b>Test Execution Date:</b> 06.01.2015<br>
 <b>Pre-condition:</b> N/A <br>
 <b>Dependencies:</b> A valid email address<br>
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td>Navigate to the main page</td><td>URL="www.sculture.com"</td><td>Main page is loaded on browser</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>2 </td><td>Click on "Sign Up" button</td><td>  </td><td>Registration page is loaded</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>3 </td><td>Fill the username field</td><td>username="Fatih"</td><td>  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>4 </td><td>Fill the email address field</td><td>email="name@domain.com"</td><td>  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
+<tr><td>1 </td><td>Navigate to the main page</td><td>URL="http://52.59.252.52:8080/sculture/index"</td><td>Main page is loaded on browser</td><td>Main page is loaded on browser</td><td>Pass</td><td>N/A</td></tr>
+<tr><td>2 </td><td>Click on "Sign Up" button</td><td>  </td><td>Registration page is loaded</td><td>Registration page is loaded</td><td>Pass</td><td>N/A</td></tr>
+<tr><td>3 </td><td>Fill the username field</td><td>username="Bülent"</td><td>  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
+<tr><td>4 </td><td>Fill the email address field</td><td>email="bulent.hacioglu@boun.edu.tr"</td><td>  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
 <tr><td>5 </td><td>Fill the password field</td><td>password="asdf1234"</td><td>  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>6 </td><td>Fill the confirm password field with same password</td><td>password="asdf1234"</td><td>If passwords match OK sign, else warning</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>7 </td><td>Click on "Sign Up" button</td><td>  </td><td>If passwords match and email is valid and not in use, email verification page is loaded</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>8 </td><td>Open the verification link on the arrived email</td><td>  </td><td>User profile page is loaded.</td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
+<tr><td>6 </td><td>Fill the confirm password field with same password</td><td>password="asdf1234"</td><td>If passwords match OK sign, else warning</td><td>Nothing appears</td><td>Fail</td><td>N/A</td></tr>
+<tr><td>7 </td><td>Click on "Sign Up" button</td><td>  </td><td>If passwords match and email is valid and not in use, homepage is loaded</td><td>Homepage is loaded</td><td>Pass</td><td>Registration is completed but homepage is loaded without being signed in.</td></tr></tbody></table>
 
 <h3>Test Case ID: TC_RG_3</h3>
 <b>Test Priority:</b> Medium<br>
@@ -67,19 +66,17 @@
 <b>Description:</b> A registered user shall be able to report an inappropriate content.<br>
 <b>Test Designed By:</b> [[Cenk Temeloğlu | CenkTemeloglu]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
-<b>Test Executed By:</b> N/A<br>
-<b>Test Execution Date:</b> N/A<br>
+<b>Test Executed By:</b> [[Bülent Hacıoğlu| BulentHacioglu]]<br>
+<b>Test Execution Date:</b> 06.01.2015<br>
 <b>Pre-condition:</b> User must be logged into the system. <br>
 <b>Dependencies:</b> N/A<br>
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
 <tr><td>1 </td><td>Click the search bar</td><td>  </td><td>Search bar shall be chosen.</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>2 </td><td>Write the story name</td><td> text = “Çemberlitaş”</td><td>"Çemberlitaş" shall be written in search field. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>3 </td><td>Click search button</td><td>  </td><td>Stories related to "Çemberlitaş" shall be loaded. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>4 </td><td>Click one of the stories shown</td><td>  </td><td>A story shall be loaded. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>5 </td><td>Click “report” button</td><td>  </td><td>Page to enter the reason of report shall be loaded.</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>6 </td><td>Enter a reason</td><td> text = "repost" </td><td>"Repost" shall be written to reason box.</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>7 </td><td>Click “submit” button</td><td>  </td><td>"Report has been successfully submitted." message shall be shown.</td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
+<tr><td>2 </td><td>Write the story name</td><td> text = “Diwali”</td><td>"Diwali" shall be written in search field. </td><td>"Diwali" is written in search field</td><td>Pass</td><td>N/A</td></tr>
+<tr><td>3 </td><td>Click enter</td><td>  </td><td>Stories related to "Diwali" shall be loaded. </td><td>Stories with tag "Diwali" are loaded</td><td>Pass</td><td>N/A</td></tr>
+<tr><td>4 </td><td>Click one of the stories shown</td><td>  </td><td>A story shall be loaded. </td><td>Story is loaded</td><td>Pass</td><td>N/A</td></tr>
+<tr><td>5 </td><td>Click “report” button</td><td>  </td><td>Report count in the story page should be incremented by 1</td><td>Report count of the story is incremented by 1</td><td>Pass</td><td>N/A</td></tr></tbody></table>
 
 <b>Post-condition:</b>
 <ul><li>The owner of the reported story shall be notified via e-mail.<br>
