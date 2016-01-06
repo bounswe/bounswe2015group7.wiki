@@ -1,6 +1,8 @@
  *  [[Code Review]]
  * Manuals
   * [[Android Application Manual | androidmanual]]
+  * [[Web Site Manual | webmanual]]
+  * [[REST Server Manual | restmanual]]
  * User Tests
   * [[ Android User Tests | anroidusertest]]
  *  Pre-Research
