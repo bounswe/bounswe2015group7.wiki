@@ -1,6 +1,6 @@
  *  [[Code Review]]
  * Manuals
-  * [[Android Application Manual || androidmanual
+  * [[Android Application Manual || androidmanual]]
  *  Pre-Research
   *  [[Crowdsourcing | Crowdsourcing]]
   *  [[Semantic Tagging and Searching | SemanticTaggingSearching]]
