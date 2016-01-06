@@ -109,17 +109,17 @@
 <b>Description:</b> A logged in user shall be able to modify a story that he/she previously created.<br>
 <b>Test Designed By:</b> [[Narin Mahmuti | NarinMahmuti]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
-<b>Test Executed By:</b> N/A<br>
-<b>Test Execution Date:</b> N/A<br>
+<b>Test Executed By:</b> [[Narin Mahmuti | NarinMahmuti]]<br>
+<b>Test Execution Date:</b> 6.1.2016<br>
 <b>Pre-condition 1:</b> Registered user must be logged in to the system <br>
 <b>Pre-condition 2:</b> There must be an existing story created by the user <br>
 <b>Dependencies:</b> N/A<br>
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td>Select a story to be edited from the list of created stories </td><td>  </td><td>Page of the selected story with the story's comments and rating is loaded</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>2 </td><td>Click on the "Modify" button </td><td>  </td><td>Story adding page is loaded on browser  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>3 </td><td>Add the desired changes to text </td><td>text = "I also wanted to mention how fascinated I was by.."</td><td>  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>4 </td><td>Click on the "Save" button</td><td>  </td><td> Updated version of the story page loads on the browser.</td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
+<tr><td>1 </td><td>Select a story to be edited from the list of created stories </td><td>  </td><td>Page of the selected story with the story's comments and rating is loaded</td><td>Page of the selected story with the story's comments and rating is loaded</td><td>Pass</td><td>N/A</td></tr>
+<tr><td>2 </td><td>Click on the "Modify" button </td><td>  </td><td>Story adding page is loaded on browser  </td><td>Story adding page is loaded on browser</td><td>Pass</td><td>Modify button is called Edit button in this case. The text that reappers on the textbox is cut in half.</td></tr>
+<tr><td>3 </td><td>Add the desired changes to text </td><td>text = "I also wanted to mention how fascinated I was by.."</td><td>  </td><td>N/A</td><td>Pass</td><td>N/A</td></tr>
+<tr><td>4 </td><td>Click on the "Save" button</td><td>  </td><td> Updated version of the story page loads on the browser.</td><td>Updated version of the story page loads on the browser.</td><td>Pass</td><td>N/A</td></tr></tbody></table>
 
 
 <h3>Test Case ID: TC_TG_1</h3>
