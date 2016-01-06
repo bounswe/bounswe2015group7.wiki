@@ -149,15 +149,15 @@
 <b>Description:</b> A logged in user shall be able to add a tag for his owned stories.<br>
 <b>Test Designed By:</b> [[Mehmet Bilal Yasar | MehmetBilalYasar]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
-<b>Test Executed By:</b> N/A<br>
-<b>Test Execution Date:</b> N/A<br>
+<b>Test Executed By:</b> [[Narin Mahmuti | NarinMahmuti]]<br>
+<b>Test Execution Date:</b> 7.1.2016<br>
 <b>Pre-condition 1:</b> Registered user must be logged in to the system <br>
 <b>Pre-condition 2:</b> There must be a story that ready to tagging before the publishing <br>
 <b>Dependencies:</b> N/A<br>
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td>Click the add tags button </td><td>  </td><td>Tagging frame will be loaded to screen  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>2 </td><td>User will add a tag </td><td>tag="bogazici"</td><td>  </td><td>tag will be added, some related tags will be displayed</td><td>N/A</td><td>N/A</td></tr></tbody></table>
+<tr><td>1 </td><td>Click the add tags button </td><td>  </td><td>Tagging frame will be loaded to screen  </td><td>N/A</td><td>Pass</td><td>Instead of a add tags button there is a textbox provided to enter the tags</td></tr>
+<tr><td>2 </td><td>User will add a tag </td><td>tag="bogazici"</td><td>  </td><td>tag will be added, some related tags will be displayed</td><td>The tag is added, no related tags suggested</td><td>N/A</td></tr></tbody></table>
 
 
 
