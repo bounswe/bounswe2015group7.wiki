@@ -230,12 +230,12 @@
 <b>Description:</b> A user shall be able to vote a story<br>
 <b>Test Designed By:</b> [[Oguzhan Murat Cakmak | OguzhanMuratCakmak]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
-<b>Test Executed By:</b> N/A<br>
-<b>Test Execution Date:</b> N/A<br>
+<b>Test Executed By:</b> [[Narin Mahmuti | NarinMahmuti]]<br>
+<b>Test Execution Date:</b> 7.1.2016<br>
 <b>Pre-condition:</b> User has logged in the system. <br>
 <b>Dependencies:</b>  A registered account on the site<br>
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td>Click/Touch a story in order to read</td><td>  </td><td>A story page is loaded</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>2 </td><td>Read story from top to bottom </td><td>story: “Golden Gate in Istanbul”</td><td>Upvote and downvote buttons shall be at the end of the story</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>3 </td><td>Click/Touch the button</td><td>  </td><td>A vote shall be stored in the system</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
+<tr><td>1 </td><td>Click/Touch a story in order to read</td><td>  </td><td>A story page is loaded</td><td>A story page is loaded</td><td>Pass</td><td>N/A</td></tr>
+<tr><td>2 </td><td>Read story from top to bottom </td><td>story: “Golden Gate in Istanbul”</td><td>Upvote and downvote buttons shall be at the end of the story</td><td>Upvote and downvote buttons appear at the end of the story</td><td>Pass</td><td>N/A</td></tr>
+<tr><td>3 </td><td>Click/Touch the button</td><td>  </td><td>A vote shall be stored in the system</td><td>A vote is stored in the system</td><td>Pass</td><td>N/A</td></tr>
