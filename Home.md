@@ -29,6 +29,9 @@ You can reach documentation here: https://github.com/bounswe/bounswe2015group7/w
   *  [[Scenarios | Scenarios]]
   *  [[Domain Analysis | DomainAnalysis]]
 
+## Declaration Of Authentic Work ##
+  * [[Declaration of authentic work | https://drive.google.com/file/d/0B0BUldEuyW9CN09MY29qUzlfWjg/view?usp=sharing ]]
+
 ## Milestone Reports ##
   * [[Milestone 3 | https://drive.google.com/file/d/0B0BUldEuyW9CZ0FITTlEUDRDMGs/view?usp=sharing ]]
   * [[Milestone 2 | https://drive.google.com/file/d/0BwtvaxRrxI3vTE03X2QtVGJZU3c/view?usp=sharing ]]
