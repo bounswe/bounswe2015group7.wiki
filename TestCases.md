@@ -212,16 +212,15 @@
 <b>Description:</b> A user shall be able to follow another user<br>
 <b>Test Designed By:</b> [[Gamze İrem Kaş | GamzeIremKas]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
-<b>Test Executed By:</b> N/A<br>
-<b>Test Execution Date:</b> N/A<br>
+<b>Test Executed By:</b>[[Gamze İrem Kaş | GamzeIremKas]]<br>
+<b>Test Execution Date:</b> 07.01.2016 <br>
 <b>Pre-condition:</b> User must be logged into the system<br>
 <b>Dependencies:</b> N/A<br>
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td>Navigate to profile page of the target user</td><td>URL="www.sculture.com/profile/targetusername"</td><td>Public parts of profile page is loaded on browser</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>2 </td><td>Click on "Follow" button</td><td>  </td><td>System sends follow request to the target user.</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>3 </td><td>Target user accepts the request</td><td>confirmRequest="true"</td><td>System updates following and follower lists of users </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>4 </td><td>Navigate to profile page of target user</td><td> URL="www.sculture.com/profile/targetusername"</td><td> Public and private parts of profile page is loaded on browser</td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
+<tr><td>1 </td><td>Navigate to profile page of the target user by clicking user name in a story</td><td>URL="http://52.59.252.52:8080/sculture/index"</td><td>Profile page is loaded on browser</td><td>As expected</td><td>PASS</td><td></td></tr>
+<tr><td>2 </td><td>Click on "Follow" button</td><td>As expected  </td><td>User followed notification appears</td><td></td><td>PASS</td><td></td></tr>
+<tr><td>4 </td><td>Navigate to recommended story part in home page</td><td>URL="http://52.59.252.52:8080/sculture/index" </td><td> Stories added by followed user are in the list</td><td>As expected</td><td>PASS</td><td></td></tr></tbody></table>
 
 <h3>Test Case ID: TC_VS_1</h3>
 <b>Test Priority:</b> Medium<br>
