@@ -149,15 +149,15 @@
 <b>Description:</b> A user shall be able to search for stories including or tagged by desired keyword(s).<br>
 <b>Test Designed By:</b> [[Abdulkadir Çelikkanat | AbdulkadirCelikkanat]]<br>
 <b>Test Design Date:</b> 29.03.2015<br>
-<b>Test Executed By:</b> N/A<br>
-<b>Test Execution Date:</b> N/A<br>
+<b>Test Executed By:</b> [[Bülent Hacıoğlu | BulentHacioglu]]<br>
+<b>Test Execution Date:</b> 07.01.2016<br>
 <b>Pre-condition:</b> At least one story including or tagged by desired keyword(s).<br>
 <b>Dependencies:</b> N/A<br>
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td>Navigate to the search page or find the search box in the home page.</td><td>URL="www.sculture.com/search/"</td><td>Search page is loaded </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
+<tr><td>1 </td><td>Navigate to the search page or find the search box in the home page.</td><td></td><td>Search page is loaded </td><td>N/A</td><td>Fail</td><td>Searchbox is already on the homepage</td></tr>
 <tr><td>2 </td><td>Type the keyword(s) into the search box.</td><td>keyword=”Diwali”</td><td>  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>3 </td><td>Click on the “Search” button</td><td>  </td><td>All stories containing the “Diwali” or tagged by “Diwali” shows up</td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
+<tr><td>3 </td><td>Click on the “Search” button</td><td>  </td><td>All stories containing the “Diwali” or tagged by “Diwali” shows up</td><td>As expected</td><td>Pass</td><td>N/A</td></tr></tbody></table>
 
 <h3>Test Case ID: TC_FU_1</h3>
 <b>Test Priority:</b> Medium<br>
