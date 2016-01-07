@@ -19,26 +19,6 @@
 <tr><td>6 </td><td>Fill the confirm password field with same password</td><td>password="asdf1234"</td><td>If passwords match OK sign, else warning</td><td>Nothing appears</td><td>Fail</td><td>N/A</td></tr>
 <tr><td>7 </td><td>Click on "Sign Up" button</td><td>  </td><td>If passwords match and email is valid and not in use, homepage is loaded</td><td>Homepage is loaded</td><td>Pass</td><td>Registration is completed but homepage is loaded without being signed in.</td></tr></tbody></table>
 
-<h3>Test Case ID: TC_RG_3</h3>
-<b>Test Priority:</b> Medium<br>
-<b>Module Name:</b> Registration<br>
-<b>Test Title:</b> Forgotten Password saving<br>
-<b>Description:</b> A user shall be able to reset his/her password with his/her password<br>
-<b>Test Designed By:</b> [[Fatih Doğan | FatihDogan]]<br>
-<b>Test Design Date:</b> 29.03.2015<br>
-<b>Test Executed By:</b> N/A<br>
-<b>Test Execution Date:</b> N/A<br>
-<b>Pre-condition:</b> User has navigated on log in page. <br>
-<b>Dependencies:</b>  A registered account on the site<br>
-
-<table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td>Click "Forgot Password" button</td><td>  </td><td>Password rescue page is loaded</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>2 </td><td>Enter the email address which the account registered with</td><td>email:"name@domain.com"</td><td>Password rescue mail is sent</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>3 </td><td>Nvigate to the link on the received emial</td><td>  </td><td>New password setting page is loaded</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>4 </td><td>Fill the password field</td><td>password="asdf1234"</td><td>  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>5 </td><td>Fill the confirm password field with same password</td><td>password="asdf1234"</td><td>If passwords match OK sign, else warning</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>7 </td><td>Click on "OK" button</td><td>  </td><td>If passwords match, prfile page is loaded</td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
-
 <h3>Test Case ID: TC_ST_1</h3>
 <b>Test Priority:</b> High<br>
 <b>Module Name:</b> Adding Story<br>
@@ -178,32 +158,6 @@
 <tr><td>1 </td><td>Navigate to the search page or find the search box in the home page.</td><td>URL="www.sculture.com/search/"</td><td>Search page is loaded </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
 <tr><td>2 </td><td>Type the keyword(s) into the search box.</td><td>keyword=”Diwali”</td><td>  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
 <tr><td>3 </td><td>Click on the “Search” button</td><td>  </td><td>All stories containing the “Diwali” or tagged by “Diwali” shows up</td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
-
-
-
-<h3>Test Case ID: TC_SE_2</h3>
-<b>Test Priority:</b> Medium<br>
-<b>Module Name:</b> Advanced Searching<br>
-<b>Test Title:</b> Searching for a keyword with using advanced search options<br>
-<b>Description:</b> A user shall be able to search for stories including or tagged by desired keyword(s), written by a specific user, in certain time interval and containing images or videos. <br>
-<b>Test Designed By:</b> [[Abdulkadir Çelikkanat | AbdulkadirCelikkanat]]<br>
-<b>Test Design Date:</b> 29.03.2015<br>
-<b>Test Executed By:</b> N/A<br>
-<b>Test Execution Date:</b> N/A<br>
-<b>Pre-condition:</b> At least one story including or tagged by desired keyword(s), written by a user "Fatih", containing an image, and added between 2014.01.04 and 2014.03.17, <br>
-<b>Dependencies:</b> N/A<br>
-
-<table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td>Navigate to the search page or find the search box in the home page.</td><td>URL="www.sculture.com/search/"</td><td>Search page is loaded </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>2 </td><td>Click on the “Advanced search” button</td><td>  </td><td>Advanced search options appear</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>3 </td><td>Type the keyword(s) into the search box.</td><td>keyword=”Diwali”</td><td>  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>4 </td><td>Type the username to  search for stories written by a certain user</td><td>writtenBy="Fatih" </td><td>  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>5 </td><td>Determine the time interval to find stories added in certain time interval</td><td>startTime=”2014.01.04” , endTime=”2014.03.17”</td><td>  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>6 </td><td>Select the location to find stories about a certain location</td><td>location="India"</td><td>  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>7 </td><td>Select time date to find stories about a certain year</td><td> year="1960" </td><td>  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>8 </td><td>Mark the checkbox “stories containing images”</td><td>containImage=”True”</td><td>  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>9 </td><td>Do not mark the checkbox “stories containing videos”</td><td>containVideo=”False”</td><td>  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>10</td><td>Click on the “Search” button</td><td>  </td><td>All stories including the “Diwali” or tagged by “Diwali”, written between 2014.01.04 and 2014.03.17, by the user “Fatih” and containing an image.</td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
 
 <h3>Test Case ID: TC_FU_1</h3>
 <b>Test Priority:</b> Medium<br>
