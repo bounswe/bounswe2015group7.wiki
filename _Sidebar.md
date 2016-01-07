@@ -29,6 +29,10 @@
  * DEVELOPMENT
   * [[DATABASE FORMAT | DatabaseFormat]]
   * [[API FORMAT | ApiFormat]]
+
+ * Declaration of Authentic Work
+  * [[Declaration of Authentic Work | https://drive.google.com/file/d/0B0BUldEuyW9CN09MY29qUzlfWjg/view?usp=sharing ]]
+
  * Milestone Reports
   * [[Milestone 3 | https://drive.google.com/file/d/0B0BUldEuyW9CZ0FITTlEUDRDMGs/view?usp=sharing ]]
   * [[Milestone 2 | https://drive.google.com/file/d/0BwtvaxRrxI3vTE03X2QtVGJZU3c/view?usp=sharing ]]
